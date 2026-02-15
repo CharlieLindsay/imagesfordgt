@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: CascadiaMono-Roman, 'Cascadia Mono';
+        font-size: 163.47px;
+        font-variation-settings: 'wght' 400;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #fefefe;
+        stroke: #000;
+        stroke-width: 2px;
+      }
+
+      .cls-4 {
+        fill: #ffab01;
+      }
+
+      .cls-5 {
+        fill: #ff4100;
+      }
+    </style>
+  </defs>
+  <rect class="cls-2" width="1920" height="1080"/>
+  <g>
+    <path class="cls-4" d="M707.6,340.85v128.97c0,175.43,145.3,317.93,324.17,317.93,162.6,0,294.68-156.76,294.68-349.74h-293.22v-192.32c0-97.57-72.98-176.82-162.82-176.82-75.56,0-139.2,56.07-157.51,131.94h-188.26c0,74.96,81.13,136.28,182.96,140.03Z"/>
+    <path class="cls-3" d="M1259.93,393.68l.37.64h-.74l.37-.64Z"/>
+    <path class="cls-5" d="M1162.48,291.83l-70.32,102.52,136.64-79.56-53.99-40.94,64.46-95.28-128.63,73.95,51.84,39.31Z"/>
+    <text class="cls-1" transform="translate(575.78 960.78) scale(.93 1)"><tspan x="0" y="0">SPEED DUCK</tspan></text>
+    <rect class="cls-4" x="863.79" y="1021.62" width="336.78" height="37.46"/>
+  </g>
+</svg>
